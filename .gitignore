@@ -1,0 +1,4 @@
+generated/
+generated2/
+*.py
+*.json
